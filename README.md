@@ -5,6 +5,13 @@
 - Entry point: main.py
 - Press 't' to change theme (green, brown, blue, gray)
 - Press 'r' to restart the game
+- Stockfish engine is required.
+
+- Download:
+- https://stockfishchess.org/download/
+
+- Place it in:
+- engine/stockfish/(important)
 
 
 
